@@ -1,0 +1,66 @@
+# Root .gitignore for multi-project workspace
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+**/coverage/
+
+# Build output
+dist/
+build/
+out/
+.cache/
+.next/
+.nuxt/
+.svelte-kit/
+.storybook/
+public/build/
+**/Public/build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+
+# Editors/OS
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+.DS_Store
+Thumbs.db
+
+# Tooling caches
+.parcel-cache/
+.vite/
+vite.config.ts.timestamp*
+tailwindcss-intellisense.json
+
+# Python caches (some utility scripts present)
+**/__pycache__/
+**/*.pyc
+
+# Archives
+*.tgz

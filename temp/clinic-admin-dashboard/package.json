@@ -1,0 +1,32 @@
+{
+  "name": "gynecology-clinic-admin-dashboard",
+  "version": "1.0.0",
+  "description": "Modern Gynecology Clinic Admin Dashboard with HTML, Tailwind CSS, JavaScript, Node.js, and Supabase",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "build": "tailwindcss -i ./public/css/input.css -o ./public/css/styles.css",
+    "watch": "tailwindcss -i ./public/css/input.css -o ./public/css/styles.css --watch"
+  },
+  "keywords": [
+    "clinic",
+    "admin",
+    "dashboard",
+    "healthcare",
+    "supabase"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "@supabase/supabase-js": "^2.38.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "barba": "^2.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "tailwindcss": "^3.3.0"
+  }
+}
